@@ -35,21 +35,7 @@ This app puts those together. It answers questions such as:
 
 ## How it works
 
-```mermaid
-flowchart LR
-  TWS[TWS on the same Mac] --> A[Account reader]
-  TWS --> M[Market reader]
-  F[IBKR daily report] --> R[Record keeper]
-  T[US Treasury] --> Y[Yield keeper]
-  A --> S[Sums]
-  S --> W[Local web server]
-  M --> W
-  R --> W
-  Y --> W
-  W --> D[One data source]
-  X[Invented portfolio] --> D
-  D --> G[Widgets] --> C[Tables and charts]
-```
+![Readers for the account, prices, daily report and yields feed a local web server. In the browser, widgets and charts ask one data source, which is either that server or the invented portfolio](docs/pictures/how-it-works.svg)
 
 - **Backend:** Python, FastAPI, SQLite and `ib_async`. Each reader runs in its own thread, so a slow chart can't hold up the account.
 - **Frontend:** TypeScript, React and TradingView's Lightweight Charts.
