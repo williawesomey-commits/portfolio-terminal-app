@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chart trial</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/trial/trial.css" />
+  </head>
+  <body>
+    <header id="header">
+      <h1>Chart trial <small>Sample data</small></h1>
+      <nav aria-label="Views">
+        <button type="button" data-view="speed">Speed</button>
+        <button type="button" data-view="links">Links</button>
+        <button type="button" data-view="future">Future line</button>
+      </nav>
+      <div id="actions"></div>
+    </header>
+    <p id="note"></p>
+    <main id="stage"></main>
+    <ul id="results" aria-live="polite"></ul>
+    <footer>
+      TradingView Lightweight Charts™. Copyright (c) 2026 TradingView, Inc.
+      <a href="https://www.tradingview.com/" target="_blank" rel="noreferrer">https://www.tradingview.com/</a>
+    </footer>
+    <script type="module" src="/src/trial/main.ts"></script>
+  </body>
+</html>

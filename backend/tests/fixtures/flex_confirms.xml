@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invented accounts and amounts. -->
+<FlexQueryResponse queryName="Trade confirmations" type="TCF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U1000001" fromDate="20260206" toDate="20260206" period="Today" whenGenerated="20260206;101200">
+      <TradeConfirms>
+        <TradeConfirm accountId="U1000001" assetCategory="OPT" symbol="BBBB  260320C00100000" underlyingSymbol="BBBB" dateTime="20260206;101100" quantity="-1" price="5.00" buySell="SELL" orderID="601" code="C" levelOfDetail="EXECUTION" />
+        <TradeConfirm accountId="U1000001" assetCategory="OPT" symbol="BBBB  260320C00110000" underlyingSymbol="BBBB" dateTime="20260206;101100" quantity="1" price="1.50" buySell="BUY" orderID="601" code="C" levelOfDetail="EXECUTION" />
+        <Order accountId="U1000001" assetCategory="OPT" symbol="BBBB" dateTime="20260206;101100" quantity="1" price="3.50" buySell="SELL" orderID="601" levelOfDetail="ORDER" />
+      </TradeConfirms>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

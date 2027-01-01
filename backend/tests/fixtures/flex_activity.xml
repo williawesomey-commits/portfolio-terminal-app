@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invented accounts and amounts. -->
+<FlexQueryResponse queryName="Daily activity" type="AF">
+  <FlexStatements count="2">
+    <FlexStatement accountId="U1000001" fromDate="20260202" toDate="20260206" period="LastBusinessWeek" whenGenerated="20260207;080000">
+      <AccountInformation accountId="U1000001" currency="CAD" />
+      <EquitySummaryInBase>
+        <EquitySummaryByReportDateInBase accountId="U1000001" reportDate="20260203" cash="1100" stock="3950" total="5050" />
+        <EquitySummaryByReportDateInBase accountId="U1000001" reportDate="20260202" cash="1000" stock="4000" total="5,000.00" />
+        <EquitySummaryByReportDateInBase accountId="U1000001" reportDate="20260204" cash="3100" stock="4000" total="7100" />
+        <EquitySummaryByReportDateInBase accountId="U1000001" reportDate="20260205" cash="3000" stock="4000" total="7000" />
+        <EquitySummaryByReportDateInBase accountId="U1000001" reportDate="20260206" cash="3000" stock="4050" total="7050" />
+      </EquitySummaryInBase>
+      <ChangeInNAV accountId="U1000001" fromDate="20260206" toDate="20260206" startingValue="7000" realized="-1,012.50" endingValue="7050" />
+      <CashTransactions>
+        <CashTransaction accountId="U1000001" currency="CAD" fxRateToBase="1" type="Deposits/Withdrawals" amount="1600" dateTime="20260204" reportDate="20260204" levelOfDetail="DETAIL" />
+        <CashTransaction accountId="U1000001" currency="USD" fxRateToBase="1.25" type="Deposits/Withdrawals" amount="400" dateTime="20260204;101500" reportDate="20260204" levelOfDetail="DETAIL" />
+        <CashTransaction accountId="U1000001" currency="CAD" fxRateToBase="1" type="Deposits/Withdrawals" amount="1600" dateTime="20260204" reportDate="20260204" levelOfDetail="SUMMARY" />
+        <CashTransaction accountId="U1000001" currency="CAD" fxRateToBase="1" type="Deposits/Withdrawals" amount="-100" dateTime="20260205" reportDate="20260205" levelOfDetail="DETAIL" />
+        <CashTransaction accountId="U1000001" currency="USD" fxRateToBase="1.25" type="Dividends" amount="4" dateTime="20260205" reportDate="20260205" levelOfDetail="DETAIL" />
+      </CashTransactions>
+      <Transfers>
+        <Transfer accountId="U1000001" currency="CAD" fxRateToBase="1" assetCategory="STK" symbol="AAAA" date="20260206" reportDate="20260206" type="INTERNAL" direction="IN" quantity="5" positionAmountInBase="50" cashTransfer="0" />
+      </Transfers>
+      <Trades>
+        <Trade accountId="U1000001" assetCategory="STK" symbol="AAAA" conid="101" underlyingSymbol="" dateTime="20260203;093001" quantity="10" tradePrice="10.5" buySell="BUY" ibOrderID="501" notes="O;P" levelOfDetail="EXECUTION" />
+        <Trade accountId="U1000001" assetCategory="STK" symbol="AAAA" conid="101" underlyingSymbol="" dateTime="20260203;093001" quantity="5" tradePrice="10.51" buySell="BUY" ibOrderID="501" notes="O;P" levelOfDetail="EXECUTION" />
+        <Trade accountId="U1000001" assetCategory="OPT" symbol="BBBB  260320C00100000" conid="201" underlyingSymbol="BBBB" dateTime="20260203;101502" quantity="1" tradePrice="4.20" buySell="BUY" ibOrderID="502" notes="O" levelOfDetail="EXECUTION" />
+        <Trade accountId="U1000001" assetCategory="OPT" symbol="BBBB  260320C00110000" conid="202" underlyingSymbol="BBBB" dateTime="20260203;101502" quantity="-1" tradePrice="1.10" buySell="SELL" ibOrderID="502" notes="O" levelOfDetail="EXECUTION" />
+        <Trade accountId="U1000001" assetCategory="OPT" symbol="CCCC  260320P00050000" conid="301" underlyingSymbol="CCCC" dateTime="20260204;140010" quantity="2" tradePrice="0.90" buySell="BUY" ibOrderID="503" notes="O" levelOfDetail="EXECUTION" />
+        <Trade accountId="U1000001" assetCategory="OPT" symbol="CCCC  260320P00045000" conid="302" underlyingSymbol="CCCC" dateTime="20260204;140048" quantity="2" tradePrice="0.40" buySell="SELL" ibOrderID="504" notes="O" levelOfDetail="EXECUTION" />
+        <Order accountId="U1000001" assetCategory="STK" symbol="AAAA" dateTime="20260203;093001" quantity="15" tradePrice="10.503" buySell="BUY" ibOrderID="501" levelOfDetail="ORDER" />
+        <Lot accountId="U1000001" assetCategory="STK" symbol="AAAA" dateTime="20260203;093001" quantity="15" tradePrice="10.503" levelOfDetail="CLOSED_LOT" />
+      </Trades>
+    </FlexStatement>
+    <FlexStatement accountId="U1000002" fromDate="20260202" toDate="20260206" period="LastBusinessWeek" whenGenerated="20260207;080000">
+      <AccountInformation accountId="U1000002" currency="CAD" />
+      <EquitySummaryInBase>
+        <EquitySummaryByReportDateInBase accountId="U1000002" reportDate="20260202" total="300" />
+      </EquitySummaryInBase>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

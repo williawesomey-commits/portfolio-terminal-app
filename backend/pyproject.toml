@@ -1,0 +1,22 @@
+[project]
+name = "portfolio-terminal-backend"
+version = "0.0.0"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "fastapi==0.168.5",
+    "ib-async==3.1.0",
+    "keyring==25.7.0",
+    "uvicorn==0.58.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# Starlette would rather have its new package for tests. It works the same with this one.
+filterwarnings = ["ignore:Using .httpx. with .starlette.testclient."]
+
+[dependency-groups]
+dev = [
+    "httpx==0.29.0",
+    "pytest==9.2.0",
+]

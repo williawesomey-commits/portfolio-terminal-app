@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "name": "IBKR",
+  "link": "live",
+  "problem": null,
+  "today": "2026-12-28",
+  "pricedOn": "2026-12-28",
+  "clock": "2:05 pm",
+  "account": {
+    "value": 20827,
+    "cash": 4700,
+    "accrued": 7,
+    "day": 188,
+    "gain": 1520.0,
+    "realised": 25.0,
+    "realisedTo": "2026-12-24",
+    "keep": 8896,
+    "spare": 2224,
+    "power": 6700,
+    "cushion": 20.0,
+    "exposure": 1.0294329476160753,
+    "uncounted": [
+      "QQQ Mar 19 500 call"
+    ],
+    "exposures": [
+      {
+        "symbol": "QQQ",
+        "name": "Nasdaq-100",
+        "idea": "qld-margin",
+        "exposure": 14000.0
+      },
+      {
+        "symbol": "XIU.TO",
+        "name": "XIU",
+        "idea": "xiu.to-tfsa",
+        "exposure": 8000.0
+      },
+      {
+        "symbol": "PTON",
+        "name": "Peloton Interactive",
+        "idea": "pton-margin",
+        "exposure": -560.0
+      }
+    ],
+    "marginRule": "In Canadian dollars. Margin as TWS works it out, for the margin account only",
+    "doubts": [],
+    "normal": null,
+    "marginOnly": true
+  },
+  "positions": [
+    {
+      "id": "qld-margin",
+      "name": "QLD",
+      "symbol": "QLD",
+      "side": "Long",
+      "legs": [
+        {
+          "name": "QLD",
+          "detail": "100 shares, 2x fund",
+          "price": 50,
+          "cost": 45,
+          "value": 7000.0,
+          "day": 140.0,
+          "dayPercent": 2.0408163265306123,
+          "gain": 700.0,
+          "exposure": 14000.0,
+          "option": null
+        }
+      ],
+      "value": 7000.0,
+      "day": 140.0,
+      "gain": 700.0,
+      "exposure": 14000.0,
+      "trades": [],
+      "test": null,
+      "thesis": null,
+      "state": {
+        "text": "No thesis",
+        "level": "none"
+      }
+    },
+    {
+      "id": "xiu.to-tfsa",
+      "name": "XIU",
+      "symbol": "XIU.TO",
+      "side": "Long",
+      "legs": [
+        {
+          "name": "XIU",
+          "detail": "200 shares",
+          "price": 40,
+          "cost": 38,
+          "value": 8000.0,
+          "day": 20.0,
+          "dayPercent": 0.2506265664160401,
+          "gain": 400.0,
+          "exposure": 8000.0,
+          "option": null
+        }
+      ],
+      "value": 8000.0,
+      "day": 20.0,
+      "gain": 400.0,
+      "exposure": 8000.0,
+      "trades": [],
+      "test": null,
+      "thesis": null,
+      "state": {
+        "text": "No thesis",
+        "level": "none"
+      }
+    },
+    {
+      "id": "pton-margin",
+      "name": "Peloton Interactive",
+      "symbol": "PTON",
+      "side": "Short",
+      "legs": [
+        {
+          "name": "PTON",
+          "detail": "50 shares short",
+          "price": 8,
+          "cost": 10,
+          "value": -560.0,
+          "day": -14.0,
+          "dayPercent": 2.564102564102564,
+          "gain": 140.0,
+          "exposure": -560.0,
+          "option": null
+        }
+      ],
+      "value": -560.0,
+      "day": -14.0,
+      "gain": 140.0,
+      "exposure": -560.0,
+      "trades": [],
+      "test": null,
+      "thesis": null,
+      "state": {
+        "text": "No thesis",
+        "level": "none"
+      }
+    },
+    {
+      "id": "qqq-margin-270319c500",
+      "name": "QQQ Mar 19 500 call",
+      "symbol": "QQQ",
+      "side": "Long",
+      "legs": [
+        {
+          "name": "QQQ Mar 19 500 call",
+          "detail": "1 contract",
+          "price": 12,
+          "cost": 10,
+          "value": 1680.0,
+          "day": 42.0,
+          "dayPercent": 2.564102564102564,
+          "gain": 280.0,
+          "exposure": null,
+          "option": {
+            "days": 81,
+            "delta": null,
+            "decay": null
+          }
+        }
+      ],
+      "value": 1680.0,
+      "day": 42.0,
+      "gain": 280.0,
+      "exposure": null,
+      "trades": [],
+      "test": null,
+      "thesis": null,
+      "state": {
+        "text": "No thesis",
+        "level": "none"
+      }
+    }
+  ],
+  "history": [
+    {
+      "time": 1772150400,
+      "value": 15000,
+      "paid": 15000
+    },
+    {
+      "time": 1795737600,
+      "value": 19500,
+      "paid": 18000
+    },
+    {
+      "time": 1798070400,
+      "value": 20500,
+      "paid": 18000
+    },
+    {
+      "time": 1798416000,
+      "value": 20827,
+      "paid": 18000
+    }
+  ],
+  "paidFrom": "2026-02-27",
+  "dates": [
+    {
+      "date": "2027-03-19",
+      "what": "500 call expires",
+      "idea": "qqq-margin-270319c500"
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Margin",
+      "account": {
+        "value": 11120,
+        "cash": 3000,
+        "accrued": 0,
+        "day": 168,
+        "gain": 1120.0,
+        "realised": 20.0,
+        "realisedTo": "2026-12-24",
+        "keep": 8896,
+        "spare": 2224,
+        "power": 6700,
+        "cushion": 20.0,
+        "exposure": 1.20863309352518,
+        "uncounted": [
+          "QQQ Mar 19 500 call"
+        ],
+        "exposures": [
+          {
+            "symbol": "QQQ",
+            "name": "Nasdaq-100",
+            "idea": "qld-margin",
+            "exposure": 14000.0
+          },
+          {
+            "symbol": "PTON",
+            "name": "Peloton Interactive",
+            "idea": "pton-margin",
+            "exposure": -560.0
+          }
+        ],
+        "marginRule": "In Canadian dollars. Margin as TWS works it out",
+        "doubts": [],
+        "normal": null
+      },
+      "positions": [
+        {
+          "id": "qld-margin",
+          "name": "QLD",
+          "symbol": "QLD",
+          "side": "Long",
+          "legs": [
+            {
+              "name": "QLD",
+              "detail": "100 shares, 2x fund",
+              "price": 50,
+              "cost": 45,
+              "value": 7000.0,
+              "day": 140.0,
+              "dayPercent": 2.0408163265306123,
+              "gain": 700.0,
+              "exposure": 14000.0,
+              "option": null
+            }
+          ],
+          "value": 7000.0,
+          "day": 140.0,
+          "gain": 700.0,
+          "exposure": 14000.0,
+          "trades": [],
+          "test": null,
+          "thesis": null,
+          "state": {
+            "text": "No thesis",
+            "level": "none"
+          }
+        },
+        {
+          "id": "pton-margin",
+          "name": "Peloton Interactive",
+          "symbol": "PTON",
+          "side": "Short",
+          "legs": [
+            {
+              "name": "PTON",
+              "detail": "50 shares short",
+              "price": 8,
+              "cost": 10,
+              "value": -560.0,
+              "day": -14.0,
+              "dayPercent": 2.564102564102564,
+              "gain": 140.0,
+              "exposure": -560.0,
+              "option": null
+            }
+          ],
+          "value": -560.0,
+          "day": -14.0,
+          "gain": 140.0,
+          "exposure": -560.0,
+          "trades": [],
+          "test": null,
+          "thesis": null,
+          "state": {
+            "text": "No thesis",
+            "level": "none"
+          }
+        },
+        {
+          "id": "qqq-margin-270319c500",
+          "name": "QQQ Mar 19 500 call",
+          "symbol": "QQQ",
+          "side": "Long",
+          "legs": [
+            {
+              "name": "QQQ Mar 19 500 call",
+              "detail": "1 contract",
+              "price": 12,
+              "cost": 10,
+              "value": 1680.0,
+              "day": 42.0,
+              "dayPercent": 2.564102564102564,
+              "gain": 280.0,
+              "exposure": null,
+              "option": {
+                "days": 81,
+                "delta": null,
+                "decay": null
+              }
+            }
+          ],
+          "value": 1680.0,
+          "day": 42.0,
+          "gain": 280.0,
+          "exposure": null,
+          "trades": [],
+          "test": null,
+          "thesis": null,
+          "state": {
+            "text": "No thesis",
+            "level": "none"
+          }
+        }
+      ],
+      "history": [
+        {
+          "time": 1772150400,
+          "value": 6000,
+          "paid": 6000
+        },
+        {
+          "time": 1795737600,
+          "value": 10000,
+          "paid": 9000
+        },
+        {
+          "time": 1798070400,
+          "value": 10850,
+          "paid": 9000
+        },
+        {
+          "time": 1798416000,
+          "value": 11120,
+          "paid": 9000
+        }
+      ],
+      "paidFrom": "2026-02-27",
+      "dates": [
+        {
+          "date": "2027-03-19",
+          "what": "500 call expires",
+          "idea": "qqq-margin-270319c500"
+        }
+      ]
+    },
+    {
+      "name": "TFSA",
+      "account": {
+        "value": 9707,
+        "cash": 1700,
+        "accrued": 7,
+        "day": 20,
+        "gain": 400.0,
+        "realised": 5.0,
+        "realisedTo": "2026-12-24",
+        "keep": null,
+        "spare": null,
+        "power": null,
+        "cushion": null,
+        "exposure": 0.8241475224065108,
+        "uncounted": [],
+        "exposures": [
+          {
+            "symbol": "XIU.TO",
+            "name": "XIU",
+            "idea": "xiu.to-tfsa",
+            "exposure": 8000.0
+          }
+        ],
+        "marginRule": "In Canadian dollars. A TFSA can't borrow, so it has no margin figures",
+        "doubts": [],
+        "normal": null
+      },
+      "positions": [
+        {
+          "id": "xiu.to-tfsa",
+          "name": "XIU",
+          "symbol": "XIU.TO",
+          "side": "Long",
+          "legs": [
+            {
+              "name": "XIU",
+              "detail": "200 shares",
+              "price": 40,
+              "cost": 38,
+              "value": 8000.0,
+              "day": 20.0,
+              "dayPercent": 0.2506265664160401,
+              "gain": 400.0,
+              "exposure": 8000.0,
+              "option": null
+            }
+          ],
+          "value": 8000.0,
+          "day": 20.0,
+          "gain": 400.0,
+          "exposure": 8000.0,
+          "trades": [],
+          "test": null,
+          "thesis": null,
+          "state": {
+            "text": "No thesis",
+            "level": "none"
+          }
+        }
+      ],
+      "history": [
+        {
+          "time": 1772150400,
+          "value": 9000,
+          "paid": 9000
+        },
+        {
+          "time": 1795737600,
+          "value": 9500,
+          "paid": 9000
+        },
+        {
+          "time": 1798070400,
+          "value": 9650,
+          "paid": 9000
+        },
+        {
+          "time": 1798416000,
+          "value": 9707,
+          "paid": 9000
+        }
+      ],
+      "paidFrom": "2026-02-27",
+      "dates": []
+    }
+  ],
+  "lists": {},
+  "quotes": {},
+  "listed": []
+}
